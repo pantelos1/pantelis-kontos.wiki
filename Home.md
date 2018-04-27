@@ -1,0 +1,1 @@
+![](https://www.google.gr/search?biw=1366&bih=662&tbm=isch&sa=1&ei=yPziWr_-Jsf1kwW_1pngCA&q=gpu&oq=gpu&gs_l=psy-ab.3..0l10.15912.17659.0.18064.4.4.0.0.0.0.111.324.0j3.4.0....0...1c.1.64.psy-ab..0.3.324.0..0i67k1.93.hn_xXEyWH7M#imgrc=t7-1Fogfa-bgUM:)Welcome to the pantelis-kontos wiki!
